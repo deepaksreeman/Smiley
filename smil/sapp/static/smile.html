@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title>SMILEY</title>
+    </head>
+    <body>
+        <h1>DEEPAK SREEMAN S - 26003612</h1>
+        <canvas id="smiley" width="800" height="600" style="border: 5px solid blue;"></canvas>
+
+        <script>
+            var c=document.getElementById("smiley");
+            var ctx=c.getContext("2d");
+
+            ctx.beginPath();
+            ctx.arc(400, 300, 250, 0, 2*Math.PI);
+            ctx.fillStyle="red";
+            ctx.fill();
+            ctx.stroke();
+
+            ctx.beginPath();
+            ctx.arc(300, 270, 40, 0, 2*Math.PI);
+            ctx.fillStyle="black";
+            ctx.fill();
+
+            ctx.beginPath();
+            ctx.arc(500, 270, 40, 0, 2*Math.PI);
+            ctx.fill();
+
+            ctx.beginPath();
+            ctx.arc(400, 350, 100, 0, Math.PI);
+            ctx.lineWidth=15;
+            ctx.stroke();
+        </script>
+    </body>
+</html>
